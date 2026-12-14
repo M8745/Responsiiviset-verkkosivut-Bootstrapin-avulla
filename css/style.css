@@ -1,0 +1,149 @@
+:root {
+    
+    --paavari: #83fc3d;
+    --vari1: #ffd45f;
+    --vari2: #ffbefc;
+    --vari3: #a2ddff;
+    --vari4: #00ffea;
+
+}
+
+
+.kuva1 {
+    width: 300px;
+    height: auto;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+
+}
+
+.keskitys {
+    text-align: justify;
+}
+
+.osio1 {
+    padding-right: 10%;
+}
+
+.teema {
+    color: var(--paavari);
+}
+
+.otsikko1 {
+    color: var(--vari1);
+}
+
+.otsikko2 {
+    color: var(--vari2);
+}
+
+.otsikko3 {
+    color: var(--vari3);
+}
+
+.otsikko4 {
+    color: var(--vari4);
+}
+
+.listat {
+    margin: 2%;
+    padding: 0;
+}
+
+.listat > li {
+    list-style-type: none;
+}
+
+.listat > li > ul {
+    margin: 2%;
+}
+
+.listat > li > ul li {
+    list-style-type: disc;
+}
+
+.listat2 {
+    margin: 3%;
+}
+
+.vali {
+    padding-top: 20px;
+}
+
+.table-responsive {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+
+
+table{
+    margin-top:20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+}
+
+table > thead > tr > th{
+    border:1px solid var(--vari4);
+}
+
+table > tbody > tr > td{
+    border:1px solid var(--vari4);
+}
+
+table > tbody > tr > th{
+    border:1px solid var(--vari4);
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table thead tr:first-child th:first-child {
+    border-top-left-radius: 15px;
+}
+
+.table thead tr:first-child th:last-child {
+    border-top-right-radius: 15px;
+}
+
+.table tbody tr:last-child th:first-child {
+    border-bottom-left-radius: 15px;
+}
+
+.table tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 15px;
+}
+
+body {
+    background-image: url(/img/pexels-codioful-7135052.jpg);
+
+}
+
+ul li::marker {
+    color: var(--vari4);
+}
+
+
+@media (max-width: 767px) {
+    .container { margin-top: 30px;}
+    section.p-5,
+    .card-body.p-5 { padding: 10px !important; }
+    .card-body ul { padding-left: 20px; }
+}
+
+@media (max-width: 575px) {
+    .navbar-brand { font-size: 15px; }
+    .table { font-size: 80%;}
+    footer a.position-absolute { padding: 20px !important; }
+    footer { padding-bottom: 80px !important; }
+    .navbar-brand { white-space: normal; order: 1; }
+    .navbar-toggler { order: 0; }
+    .navbar-collapse { order: 2; }
+}
